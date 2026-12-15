@@ -1,0 +1,15 @@
+PRÁCTICA DE LABORATORIO DE CÓMPUTO
+
+Nombre: Romero Escalante Italia Naomi
+
+Grupo: 5DM
+
+Especialidad: Programación
+
+¿Qué es GitHub y cuál es su importancia?
+
+GitHub es una plataforma en línea que permite almacenar, 
+organizar y compartir archivos y proyectos de programación.
+Su importancia consiste en que facilita el respaldo de los
+trabajos, permite llevar un control de los cambios realizados
+y ayuda a colaborar con otras personas en el desarrollo de proyectos.
